@@ -1,0 +1,15 @@
+{
+  "name": "bakend1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "pruebas.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node pruebas.js",
+    "dev": " node --watch pruebas.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
